@@ -399,6 +399,28 @@ function addToCart(id) {
   updateAddButton(id);
   showToast(`${product.name} added to bag!`);
   animateBadge();
+
+  // GA4 - Add to Cart Tracking
+window.dataLayer = window.dataLayer || [];
+
+window.dataLayer.push({ ecommerce: null });
+
+window.dataLayer.push({
+  event: "add_to_cart",
+  ecommerce: {
+    currency: "INR",
+    value: Number(product.price),
+    items: [{
+      item_id: String(product.id),
+      item_name: product.name,
+      item_category: product.category,
+      price: Number(product.price),
+      quantity: 1
+    }]
+  }
+});
+
+
 }
 
 /**
