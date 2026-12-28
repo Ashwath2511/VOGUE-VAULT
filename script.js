@@ -125,13 +125,27 @@ const PRODUCTS = [
   { id: 23, name: 'Leather Crossbody Bag', category: 'bags', price: 4599, oldPrice: 5499, badge: 'Sale', image: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=85', alt: 'Leather crossbody handbag' },
   { id: 24, name: 'Mini Shoulder Bag', category: 'bags', price: 3299,  badge: 'New', image: 'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&q=85', alt: 'Mini shoulder bag' },
   { id: 25, name: 'Everyday Sneakers', category: 'footwear', price: 3899,  badge: 'Bestseller', image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=85', alt: 'Minimal everyday sneakers' },
-  { id: 26, name: 'Leather Loafers', category: 'footwear', price: 4999,  badge: 'New', image: 'https://images.unsplash.com/photo-152 shoe?w=600&q=85', alt: 'Leather loafers' },
   { id: 27, name: 'Minimal Strap Sandals', category: 'footwear', price: 2799, oldPrice: 3299, badge: 'Sale', image: 'https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&q=85', alt: 'Minimal strap sandals' },
-  { id: 26, name: 'Leather Loafers', category: 'footwear', price: 4999,  badge: 'New', image: 'https://images.unsplash.com/photo-1614252369475-531bea835eb1?w=600&q=85', alt: 'Leather loafers' },
+  { id: 28, name: 'Leather Loafers', category: 'footwear', price: 4999,  badge: 'New', image: 'https://images.unsplash.com/photo-1614252369475-531bea835eb1?w=600&q=85', alt: 'Leather loafers' },
   { id: 29, name: 'Layered Chain Necklace', category: 'jewellery', price: 1899,  badge: null, image: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&q=85', alt: 'Layered chain necklace' },
   { id: 30, name: 'Everyday Watch', category: 'accessories', price: 5299,  badge: null, image: 'https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600&q=85', alt: 'Classic wristwatch' },
   { id: 31, name: 'Silk Hair Scrunchie Set', category: 'accessories', price: 799,  badge: 'Bestseller', image: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=85', alt: 'Hair accessories' },
   { id: 32, name: 'Daily Glow Skincare Set', category: 'beauty', price: 2499,  badge: 'New', image: 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600&q=85', alt: 'Skincare bottles' },
+
+  { id: 33, name: 'Nova X5 Smartphone 128GB', category: 'mobiles', price: 24999, oldPrice: 27999, badge: 'Bestseller', image: 'https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600&q=85', alt: 'Modern smartphone' },
+  { id: 34, name: 'Pixelate Pro 5G Smartphone', category: 'mobiles', price: 38999, badge: 'New', image: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=85', alt: 'Premium smartphone' },
+  { id: 35, name: 'AeroBook 14 Laptop', category: 'computers', price: 58999, oldPrice: 64999, badge: 'Sale', image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&q=85', alt: 'Laptop on a desk' },
+  { id: 36, name: 'StudioPad 11 Tablet', category: 'computers', price: 32999, badge: 'New', image: 'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=600&q=85', alt: 'Tablet device' },
+  { id: 37, name: 'SonicWave Wireless Headphones', category: 'audio', price: 4999, oldPrice: 5999, badge: 'Bestseller', image: 'https://images.unsplash.com/photo-1509540304457-7b7b1c2c2f4d?w=600&q=85', alt: 'Wireless headphones' },
+  { id: 38, name: 'AirBeat True Wireless Earbuds', category: 'audio', price: 2499, badge: 'New', image: 'https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600&q=85', alt: 'Wireless earbuds' },
+  { id: 39, name: 'Pulse Fitness Smartwatch', category: 'audio', price: 6999, badge: null, image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=85', alt: 'Smart watch' },
+  { id: 40, name: 'Pocket 4K Action Camera', category: 'cameras', price: 18999, badge: 'New', image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600&q=85', alt: 'Digital camera' },
+  { id: 41, name: 'Mirrorless Creator Camera', category: 'cameras', price: 74999, oldPrice: 82999, badge: 'Featured', image: 'https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=600&q=85', alt: 'Mirrorless camera' },
+  { id: 42, name: 'MagSafe Wireless Charger', category: 'gadgets', price: 1999, badge: null, image: 'https://images.unsplash.com/photo-1609592806596-b43badae1a3f?w=600&q=85', alt: 'Wireless charging accessory' },
+  { id: 43, name: 'Portable Bluetooth Speaker', category: 'gadgets', price: 3299, badge: 'Bestseller', image: 'https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&q=85', alt: 'Portable Bluetooth speaker' },
+  { id: 44, name: 'Smart LED Desk Lamp', category: 'smart-home', price: 2799, badge: 'New', image: 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&q=85', alt: 'Modern desk lamp' },
+  { id: 45, name: 'Indoor Smart Security Camera', category: 'smart-home', price: 4599, badge: null, image: 'https://images.unsplash.com/photo-1558002038-1055907df827?w=600&q=85', alt: 'Home security camera' },
+  { id: 46, name: 'Multiport USB-C Hub', category: 'gadgets', price: 1799, oldPrice: 2199, badge: 'Sale', image: 'https://images.unsplash.com/photo-1625842268584-8f3296236761?w=600&q=85', alt: 'USB-C connectivity hub' },
 ];
 
 /* ── 2. STATE ───────────────────────────────────────────── */
@@ -143,6 +157,8 @@ let currentSort   = 'featured';
 
 /* ── 3. INIT ────────────────────────────────────────────── */
 document.addEventListener('DOMContentLoaded', () => {
+  currentCat = document.body.dataset.category || 'all';
+  document.querySelectorAll('.chip').forEach(chip => chip.classList.toggle('active', chip.getAttribute('onclick')?.includes(`'${currentCat}'`)));
   loadTheme();
   loadCart();
   showSkeletons();

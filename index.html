@@ -23,7 +23,7 @@
   <!-- Custom Styles -->
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
+<body data-category="all">
 
   <!-- ═══════════════════════════════════════
        NAVBAR
@@ -69,6 +69,9 @@
         <ul class="navbar-nav mx-auto gap-1">
           <li class="nav-item">
             <a class="nav-link active" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#collections">Collections</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="#shop">Shop</a>
@@ -135,6 +138,29 @@
     </div>
   </section>
 
+
+  <!-- COLLECTIONS -->
+  <section id="collections" class="collections-section">
+    <div class="container-xl">
+      <div class="collections-heading">
+        <div><p class="section-eyebrow">EXPLORE BY CATEGORY</p><h2 class="section-title">Shop our collections</h2></div>
+        <p class="collections-intro">From everyday essentials to the latest technology, find something made for your life.</p>
+      </div>
+      <div class="collections-grid">
+        <a class="collection-tile collection-fashion" href="collections/tops.html"><span class="collection-kicker">THE WARDROBE</span><strong>Fashion & Clothing</strong><span>Explore apparel <i class="bi bi-arrow-up-right"></i></span></a>
+        <a class="collection-tile collection-shoes" href="collections/footwear.html"><span class="collection-kicker">STEP OUT</span><strong>Footwear</strong><span>Find your fit <i class="bi bi-arrow-up-right"></i></span></a>
+        <a class="collection-tile collection-bags" href="collections/bags.html"><span class="collection-kicker">CARRY WELL</span><strong>Bags & Accessories</strong><span>Explore the edit <i class="bi bi-arrow-up-right"></i></span></a>
+        <a class="collection-tile collection-mobile" href="collections/mobiles.html"><span class="collection-kicker">SMARTER EVERY DAY</span><strong>Mobiles</strong><span>Discover phones <i class="bi bi-arrow-up-right"></i></span></a>
+        <a class="collection-tile collection-audio" href="collections/audio.html"><span class="collection-kicker">SOUND THAT MOVES</span><strong>Audio & Wearables</strong><span>Listen in <i class="bi bi-arrow-up-right"></i></span></a>
+        <a class="collection-tile collection-computing" href="collections/computers.html"><span class="collection-kicker">WORK. CREATE. PLAY.</span><strong>Computers & Tablets</strong><span>Explore devices <i class="bi bi-arrow-up-right"></i></span></a>
+        <a class="collection-tile collection-gadgets" href="collections/gadgets.html"><span class="collection-kicker">LITTLE UPGRADES</span><strong>Smart Gadgets</strong><span>See what's new <i class="bi bi-arrow-up-right"></i></span></a>
+        <a class="collection-tile collection-camera" href="collections/cameras.html"><span class="collection-kicker">CAPTURE MORE</span><strong>Cameras</strong><span>Find your angle <i class="bi bi-arrow-up-right"></i></span></a>
+        <a class="collection-tile collection-home" href="collections/smart-home.html"><span class="collection-kicker">A BETTER HOME</span><strong>Smart Home</strong><span>Make life easier <i class="bi bi-arrow-up-right"></i></span></a>
+        <a class="collection-tile collection-beauty" href="collections/beauty.html"><span class="collection-kicker">THE FINISHING TOUCH</span><strong>Beauty & Care</strong><span>Shop essentials <i class="bi bi-arrow-up-right"></i></span></a>
+      </div>
+    </div>
+  </section>
+
   <!-- ═══════════════════════════════════════
        SHOP SECTION
   ═══════════════════════════════════════ -->
@@ -186,6 +212,12 @@
         <button class="chip" onclick="setCategory('bags', this)">Bags</button>
         <button class="chip" onclick="setCategory('jewellery', this)">Jewellery</button>
         <button class="chip" onclick="setCategory('beauty', this)">Beauty</button>
+        <button class="chip" onclick="setCategory('mobiles', this)">Mobiles</button>
+        <button class="chip" onclick="setCategory('audio', this)">Audio</button>
+        <button class="chip" onclick="setCategory('computers', this)">Computers</button>
+        <button class="chip" onclick="setCategory('cameras', this)">Cameras</button>
+        <button class="chip" onclick="setCategory('gadgets', this)">Gadgets</button>
+        <button class="chip" onclick="setCategory('smart-home', this)">Smart Home</button>
       </div>
 
       <!-- Skeleton Loader -->

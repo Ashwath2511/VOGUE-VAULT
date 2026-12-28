@@ -1094,3 +1094,32 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
     transition-duration: .01ms !important;
   }
 }
+
+
+/* ── COLLECTION LANDING ─────────────────────────────── */
+.collections-section { padding: 5.5rem 0 4.5rem; background: var(--bg-main); }
+.collections-heading { display:flex; align-items:end; justify-content:space-between; gap:2rem; margin-bottom:2rem; }
+.collections-intro { max-width:390px; color:var(--text-muted); font-size:.92rem; line-height:1.7; margin:0 0 .45rem; }
+.collections-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; }
+.collection-tile { min-height:220px; padding:1.35rem; border-radius:5px; display:flex; flex-direction:column; justify-content:flex-end; gap:.55rem; text-decoration:none; color:#fff; position:relative; overflow:hidden; isolation:isolate; background-size:cover; background-position:center; transition:transform .25s ease,filter .25s ease; }
+.collection-tile::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg,rgba(0,0,0,.04),rgba(0,0,0,.72)); }
+.collection-tile:hover { transform:translateY(-4px); filter:saturate(1.12); color:#fff; }
+.collection-tile strong { font-family:'Cormorant Garamond',serif; font-size:clamp(1.65rem,2.5vw,2.25rem); font-weight:600; line-height:1.05; }
+.collection-tile span:last-child { font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; }
+.collection-kicker { font-size:.6rem; letter-spacing:.18em; font-weight:600; }
+.collection-fashion { background-image:url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900&q=85'); grid-column:span 2; }
+.collection-shoes { background-image:url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900&q=85'); }
+.collection-bags { background-image:url('https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=900&q=85'); }
+.collection-mobile { background-image:url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=900&q=85'); }
+.collection-audio { background-image:url('https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900&q=85'); }
+.collection-computing { background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&q=85'); grid-column:span 2; }
+.collection-gadgets { background-image:url('https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=900&q=85'); }
+.collection-camera { background-image:url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=900&q=85'); }
+.collection-home { background-image:url('https://images.unsplash.com/photo-1558002038-1055907df827?w=900&q=85'); }
+.collection-beauty { background-image:url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=900&q=85'); }
+.collection-page-hero { padding:9rem 0 3rem; background:var(--bg-soft); }
+.collection-page-hero .section-title { margin-bottom:.5rem; }
+.collection-breadcrumb { font-size:.75rem; color:var(--text-muted); margin-bottom:1rem; }
+.collection-breadcrumb a { color:inherit; text-decoration:none; }
+@media(max-width:991.98px) { .collections-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .collection-fashion,.collection-computing { grid-column:span 2; } }
+@media(max-width:575.98px) { .collections-section { padding:3.5rem 0; } .collections-heading { display:block; } .collections-intro { margin-top:.8rem; } .collections-grid { gap:.7rem; } .collection-tile { min-height:170px; padding:1rem; } .collection-tile strong { font-size:1.5rem; } .collection-kicker { font-size:.52rem; } }
