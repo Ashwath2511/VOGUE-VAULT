@@ -112,6 +112,26 @@ const PRODUCTS = [
     image: 'https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=600&q=80',
     alt: 'Charcoal wool peacoat',
   },
+  { id: 13, name: 'Ribbed Cotton Tank', category: 'tops', price: 1199, oldPrice: 1599, badge: 'Bestseller', image: 'https://images.unsplash.com/photo-1583292650898-7d22cd27ca6f?w=600&q=85', alt: 'Ribbed cotton tank top' },
+  { id: 14, name: 'Classic Oxford Shirt', category: 'tops', price: 2199,  badge: 'New', image: 'https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600&q=85', alt: 'Blue Oxford shirt' },
+  { id: 15, name: 'Relaxed Knit Polo', category: 'tops', price: 2899,  badge: null, image: 'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&q=85', alt: 'Knit polo shirt' },
+  { id: 16, name: 'Tailored Pleated Pants', category: 'bottoms', price: 3599, oldPrice: 4299, badge: 'Sale', image: 'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600&q=85', alt: 'Tailored pleated trousers' },
+  { id: 17, name: 'Denim Mini Skirt', category: 'bottoms', price: 2399,  badge: 'New', image: 'https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=600&q=85', alt: 'Denim mini skirt' },
+  { id: 18, name: 'Everyday Midi Skirt', category: 'bottoms', price: 2799,  badge: null, image: 'https://images.unsplash.com/photo-1582142306909-195724d33ffc?w=600&q=85', alt: 'Midi skirt' },
+  { id: 19, name: 'Cropped Leather Jacket', category: 'outerwear', price: 7999, oldPrice: 9499, badge: 'Sale', image: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&q=85', alt: 'Black leather jacket' },
+  { id: 20, name: 'Quilted Puffer Jacket', category: 'outerwear', price: 6999,  badge: 'New', image: 'https://images.unsplash.com/photo-1544923246-77307dd654cb?w=600&q=85', alt: 'Quilted puffer jacket' },
+  { id: 21, name: 'Ribbed Knit Midi Dress', category: 'dresses', price: 3999,  badge: 'Bestseller', image: 'https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=600&q=85', alt: 'Ribbed knit midi dress' },
+  { id: 22, name: 'Evening Column Dress', category: 'dresses', price: 6299,  badge: 'New', image: 'https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=600&q=85', alt: 'Elegant evening dress' },
+  { id: 23, name: 'Leather Crossbody Bag', category: 'bags', price: 4599, oldPrice: 5499, badge: 'Sale', image: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=85', alt: 'Leather crossbody handbag' },
+  { id: 24, name: 'Mini Shoulder Bag', category: 'bags', price: 3299,  badge: 'New', image: 'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&q=85', alt: 'Mini shoulder bag' },
+  { id: 25, name: 'Everyday Sneakers', category: 'footwear', price: 3899,  badge: 'Bestseller', image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=85', alt: 'Minimal everyday sneakers' },
+  { id: 26, name: 'Leather Loafers', category: 'footwear', price: 4999,  badge: 'New', image: 'https://images.unsplash.com/photo-152 shoe?w=600&q=85', alt: 'Leather loafers' },
+  { id: 27, name: 'Minimal Strap Sandals', category: 'footwear', price: 2799, oldPrice: 3299, badge: 'Sale', image: 'https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&q=85', alt: 'Minimal strap sandals' },
+  { id: 26, name: 'Leather Loafers', category: 'footwear', price: 4999,  badge: 'New', image: 'https://images.unsplash.com/photo-1614252369475-531bea835eb1?w=600&q=85', alt: 'Leather loafers' },
+  { id: 29, name: 'Layered Chain Necklace', category: 'jewellery', price: 1899,  badge: null, image: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&q=85', alt: 'Layered chain necklace' },
+  { id: 30, name: 'Everyday Watch', category: 'accessories', price: 5299,  badge: null, image: 'https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600&q=85', alt: 'Classic wristwatch' },
+  { id: 31, name: 'Silk Hair Scrunchie Set', category: 'accessories', price: 799,  badge: 'Bestseller', image: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=85', alt: 'Hair accessories' },
+  { id: 32, name: 'Daily Glow Skincare Set', category: 'beauty', price: 2499,  badge: 'New', image: 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600&q=85', alt: 'Skincare bottles' },
 ];
 
 /* ── 2. STATE ───────────────────────────────────────────── */
@@ -119,6 +139,7 @@ let cart          = [];
 let currentQuery  = '';
 let currentCat    = 'all';
 let cartOpen      = false;
+let currentSort   = 'featured';
 
 /* ── 3. INIT ────────────────────────────────────────────── */
 document.addEventListener('DOMContentLoaded', () => {
@@ -127,7 +148,7 @@ document.addEventListener('DOMContentLoaded', () => {
   showSkeletons();
   // Simulate a brief loading delay for skeleton UX
   setTimeout(() => {
-    renderProducts(PRODUCTS);
+    applyFilters();
     hideSkeletons();
   }, 1100);
   updateCartUI();
@@ -250,6 +271,9 @@ function renderProducts(products) {
           <div class="product-body">
             <p class="product-category">${capitalize(p.category)}</p>
             <p class="product-name">${p.name}</p>
+            <div class="product-rating" aria-label="Customer rating 4.8 out of 5">
+              <span aria-hidden="true">★★★★★</span><small>4.8</small>
+            </div>
             <div class="product-footer">
               <div>
                 ${oldPrice}
@@ -314,6 +338,9 @@ function applyFilters() {
     );
   }
 
+  if (currentSort === 'price-low') filtered = [...filtered].sort((a, b) => a.price - b.price);
+  if (currentSort === 'price-high') filtered = [...filtered].sort((a, b) => b.price - a.price);
+  if (currentSort === 'newest') filtered = [...filtered].sort((a, b) => b.id - a.id);
   renderProducts(filtered);
 }
 
@@ -324,6 +351,13 @@ function clearSearch() {
   document.getElementById('searchInput').value = '';
   document.getElementById('searchClear').style.display = 'none';
   currentQuery = '';
+  applyFilters();
+}
+
+
+/* Sort the currently filtered collection without losing search/category state. */
+function sortProducts(value) {
+  currentSort = value;
   applyFilters();
 }
 
@@ -495,8 +529,21 @@ function toggleCart() {
 function showToast(message) {
   document.getElementById('toastMessage').textContent = message;
   const toastEl = document.getElementById('cartToast');
-  const toast   = bootstrap.Toast.getOrCreateInstance(toastEl, { delay: 2200 });
-  toast.show();
+  if (window.bootstrap?.Toast) {
+    const toast = bootstrap.Toast.getOrCreateInstance(toastEl, { delay: 2200 });
+    toast.show();
+  } else {
+    toastEl.classList.add('show', 'fallback-toast');
+    window.setTimeout(() => toastEl.classList.remove('show', 'fallback-toast'), 2200);
+  }
+}
+
+function checkoutDemo() {
+  if (!cart.length) {
+    showToast('Your bag is empty.');
+    return;
+  }
+  showToast('Demo store: checkout integration can be connected here.');
 }
 
 /* ── 12. BADGE ANIMATION ────────────────────────────────── */
